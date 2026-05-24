@@ -1,12 +1,7 @@
-What you're building is:
+## What you're building is:
 
-```text
-Jenkins Controller (EC2)
-        │
-        │ JNLP Port 5000
-        ▼
-ECS Fargate Jenkins Agents (Dynamic)
-```
+![Jenkins Controller to ECS Fargate Agents Flow](/assets/ChatGPT%20Image%20May%2025,%202026,%2012_49_39%20AM.png)
+
 ---
 
 # Phase 1: Launch Jenkins Controller EC2
